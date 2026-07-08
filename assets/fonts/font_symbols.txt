@@ -1,0 +1,7 @@
+# UI font symbol source for ui_font_cn_22.c
+# When adding new Chinese UI text, add the new characters here and regenerate
+# components/ui/fonts/ui_font_cn_22.c with lv_font_conv.
+
+预设参数调音器节拍器旁路保存加载效果链工具启用关闭音量速度反馈混合输入输出返回开关状态模块
+
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 +-*/.%:()[]
